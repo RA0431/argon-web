@@ -1,37 +1,37 @@
 {
- "updated": "2026-12-04T07:47:52.783Z",
+ "updated": "2026-12-04T16:53:38.286Z",
  "region": "IN",
  "youtube": [],
  "apple": [
   {
    "title": "Luxury",
    "artist": "Cheema Y & Gur Sidhu",
-   "saavnId": "8v3hrNHV",
-   "saavnTitle": "Luxury"
+   "saavnId": null
   },
   {
    "title": "Ashke",
    "artist": "Karan Aujla & MXRCI",
-   "saavnId": "AhkSYQEF",
-   "saavnTitle": "Ashke"
+   "saavnId": null
   },
   {
    "title": "Louie V (feat. Gurlez Akhtar)",
    "artist": "Cheema Y & Gur Sidhu",
-   "saavnId": "BGN9mEA7",
-   "saavnTitle": "Louie V"
+   "saavnId": null
   },
   {
    "title": "Brownie",
    "artist": "Cheema Y & Gur Sidhu",
-   "saavnId": "jE5oLvZK",
-   "saavnTitle": "Brownie"
+   "saavnId": null
   },
   {
    "title": "Baba Marley",
    "artist": "Cheema Y & Gur Sidhu",
-   "saavnId": "AUxSLcRs",
-   "saavnTitle": "Baba Marley"
+   "saavnId": null
+  },
+  {
+   "title": "Ghost",
+   "artist": "Cheema Y & Gur Sidhu",
+   "saavnId": null
   },
   {
    "title": "Veezha Veera (From \"OM Chapter 1: Udhiram  - The Blood Wood\") [Tamil]",
@@ -39,38 +39,23 @@
    "saavnId": null
   },
   {
-   "title": "Ghost",
+   "title": "Pull Up",
    "artist": "Cheema Y & Gur Sidhu",
-   "saavnId": "fBlL7tzT",
-   "saavnTitle": "Ghost"
+   "saavnId": null
   },
   {
    "title": "Dilruba Dilnasheen",
    "artist": "Rito Riba & Siddhant Kaushal",
-   "saavnId": "ISio-iOf",
-   "saavnTitle": "Dilruba Dilnasheen"
-  },
-  {
-   "title": "Pull Up",
-   "artist": "Cheema Y & Gur Sidhu",
-   "saavnId": "85AGFeQU",
-   "saavnTitle": "Pull Up"
+   "saavnId": null
   },
   {
    "title": "LOA",
    "artist": "Cheema Y & Gur Sidhu",
-   "saavnId": "DdcPVfhK",
-   "saavnTitle": "LOA"
+   "saavnId": null
   },
   {
    "title": "G-Star",
    "artist": "Cheema Y & Gur Sidhu",
-   "saavnId": "uj4HhKx9",
-   "saavnTitle": "G-Star"
-  },
-  {
-   "title": "FA FA FA (From \"O.M: Operation Mole\")",
-   "artist": "Sai Abhyankkar & Thamizh Aadhavan",
    "saavnId": null
   },
   {
@@ -81,50 +66,52 @@
   {
    "title": "Gehra Hua",
    "artist": "Shashwat Sachdev, Arijit Singh, Irshad Kamil & Armaan Khan",
-   "saavnId": "YiVML4Zo",
-   "saavnTitle": "Gehra Hua (From \"Dhurandhar\")"
+   "saavnId": null
+  },
+  {
+   "title": "FA FA FA (From \"O.M: Operation Mole\")",
+   "artist": "Sai Abhyankkar & Thamizh Aadhavan",
+   "saavnId": null
   },
   {
    "title": "Antidote",
    "artist": "Karan Aujla",
-   "saavnId": "OTmiAydz",
-   "saavnTitle": "ANTIDOTE"
+   "saavnId": null
   },
   {
    "title": "Straight Up",
    "artist": "Karan Aujla & MXRCI",
-   "saavnId": "VD-330VU",
-   "saavnTitle": "Straight Up"
+   "saavnId": null
   },
   {
    "title": "Tu Mil Jaaye (From \"KING\")",
    "artist": "Sachin-Jigar, Arijit Singh, Ed Sheeran, Madhubanti Bagchi & Kumaar",
-   "saavnId": "QcfFd62t",
-   "saavnTitle": "Tu Mil Jaaye (From \"KING\")"
+   "saavnId": null
   },
   {
    "title": "Customs",
    "artist": "Cheema Y & Gur Sidhu",
-   "saavnId": "1zNKv5ee",
-   "saavnTitle": "Customs"
-  },
-  {
-   "title": "Radhimaa (feat. Sai Smriti) [From \"Think Indie\"]",
-   "artist": "Sai Abhyankkar, Nargis Teji, Asma Teji & Vivek",
-   "saavnId": "P5pjB99X",
-   "saavnTitle": "Radhimaa (From \"Think Indie\")"
-  },
-  {
-   "title": "Shree Hanuman Chalisa",
-   "artist": "Hariharan",
-   "saavnId": "7CwLvXc6",
-   "saavnTitle": "Shree Hanuman Chalisa"
+   "saavnId": null
   },
   {
    "title": "Perfume (feat. Sargi Maan)",
    "artist": "Cheema Y & Gur Sidhu",
-   "saavnId": "wDu8P5rB",
-   "saavnTitle": "Perfume"
+   "saavnId": null
+  },
+  {
+   "title": "Radhimaa (feat. Sai Smriti) [From \"Think Indie\"]",
+   "artist": "Sai Abhyankkar, Nargis Teji, Asma Teji & Vivek",
+   "saavnId": null
+  },
+  {
+   "title": "For A Reason",
+   "artist": "Karan Aujla & Ikky",
+   "saavnId": null
+  },
+  {
+   "title": "Arz Kiya Hai  Coke Studio Bharat",
+   "artist": "Anuv Jain",
+   "saavnId": null
   },
   {
    "title": "Alaakaa Loova (From \"OM Chapter 1: Udhiram  - The Blood Wood\") [Tamil]",
@@ -132,22 +119,14 @@
    "saavnId": null
   },
   {
-   "title": "Arz Kiya Hai  Coke Studio Bharat",
-   "artist": "Anuv Jain",
-   "saavnId": "cli-P2pu",
-   "saavnTitle": "Arz Kiya Hai | Coke Studio Bharat"
+   "title": "Shree Hanuman Chalisa",
+   "artist": "Hariharan",
+   "saavnId": null
   },
   {
-   "title": "For A Reason",
+   "title": "I Really Do...",
    "artist": "Karan Aujla & Ikky",
-   "saavnId": "sN24LH3L",
-   "saavnTitle": "For A Reason"
-  },
-  {
-   "title": "KALYANI (Remix)",
-   "artist": "ARJN, KDS, FIFTY4 & Shreya Ghoshal",
-   "saavnId": "y-0pauOM",
-   "saavnTitle": "KALYANI"
+   "saavnId": null
   }
  ]
 }
