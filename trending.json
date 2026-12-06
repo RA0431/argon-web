@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T16:59:11.788Z",
+ "updated": "2026-12-06T23:14:25.018Z",
  "region": "IN",
  "youtube": [],
  "apple": [
@@ -14,12 +14,12 @@
    "saavnId": null
   },
   {
-   "title": "Louie V (feat. Gurlez Akhtar)",
+   "title": "Brownie",
    "artist": "Cheema Y & Gur Sidhu",
    "saavnId": null
   },
   {
-   "title": "Brownie",
+   "title": "Louie V (feat. Gurlez Akhtar)",
    "artist": "Cheema Y & Gur Sidhu",
    "saavnId": null
   },
@@ -39,18 +39,13 @@
    "saavnId": null
   },
   {
-   "title": "Veezha Veera (From \"OM Chapter 1: Udhiram  - The Blood Wood\") [Tamil]",
-   "artist": "Sai Abhyankkar, Tippu & Arun Srinivasan",
-   "saavnId": null
-  },
-  {
-   "title": "Ghost",
-   "artist": "Cheema Y & Gur Sidhu",
-   "saavnId": null
-  },
-  {
    "title": "Gehra Hua",
    "artist": "Shashwat Sachdev, Arijit Singh, Irshad Kamil & Armaan Khan",
+   "saavnId": null
+  },
+  {
+   "title": "Veezha Veera (From \"OM Chapter 1: Udhiram  - The Blood Wood\") [Tamil]",
+   "artist": "Sai Abhyankkar, Tippu & Arun Srinivasan",
    "saavnId": null
   },
   {
@@ -64,12 +59,7 @@
    "saavnId": null
   },
   {
-   "title": "LOA",
-   "artist": "Cheema Y & Gur Sidhu",
-   "saavnId": null
-  },
-  {
-   "title": "Pull Up",
+   "title": "Ghost",
    "artist": "Cheema Y & Gur Sidhu",
    "saavnId": null
   },
@@ -79,23 +69,33 @@
    "saavnId": null
   },
   {
-   "title": "G-Star",
-   "artist": "Cheema Y & Gur Sidhu",
-   "saavnId": null
-  },
-  {
    "title": "FA FA FA (From \"O.M: Operation Mole\")",
    "artist": "Sai Abhyankkar & Thamizh Aadhavan",
    "saavnId": null
   },
   {
-   "title": "Customs",
+   "title": "LOA",
+   "artist": "Cheema Y & Gur Sidhu",
+   "saavnId": null
+  },
+  {
+   "title": "G-Star",
+   "artist": "Cheema Y & Gur Sidhu",
+   "saavnId": null
+  },
+  {
+   "title": "Pull Up",
    "artist": "Cheema Y & Gur Sidhu",
    "saavnId": null
   },
   {
    "title": "Radhimaa (feat. Sai Smriti) [From \"Think Indie\"]",
    "artist": "Sai Abhyankkar, Nargis Teji, Asma Teji & Vivek",
+   "saavnId": null
+  },
+  {
+   "title": "Customs",
+   "artist": "Cheema Y & Gur Sidhu",
    "saavnId": null
   },
   {
@@ -109,23 +109,23 @@
    "saavnId": null
   },
   {
-   "title": "I Really Do...",
-   "artist": "Karan Aujla & Ikky",
-   "saavnId": null
-  },
-  {
-   "title": "Perfume (feat. Sargi Maan)",
-   "artist": "Cheema Y & Gur Sidhu",
-   "saavnId": null
-  },
-  {
    "title": "Lover",
    "artist": "Diljit Dosanjh",
    "saavnId": null
   },
   {
-   "title": "Alaakaa Loova (From \"OM Chapter 1: Udhiram  - The Blood Wood\") [Tamil]",
-   "artist": "Sai Abhyankkar & Rokesh",
+   "title": "I Really Do...",
+   "artist": "Karan Aujla & Ikky",
+   "saavnId": null
+  },
+  {
+   "title": "Aeroplane (From \"Think Indie\")",
+   "artist": "Paal Dabba",
+   "saavnId": null
+  },
+  {
+   "title": "KALYANI (Remix)",
+   "artist": "ARJN, KDS, FIFTY4 & Shreya Ghoshal",
    "saavnId": null
   }
  ]
