@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T07:51:19.195Z",
+ "updated": "2026-12-07T21:45:02.485Z",
  "region": "IN",
  "youtube": [],
  "apple": [
@@ -39,11 +39,6 @@
    "saavnId": null
   },
   {
-   "title": "Gehra Hua",
-   "artist": "Shashwat Sachdev, Arijit Singh, Irshad Kamil & Armaan Khan",
-   "saavnId": null
-  },
-  {
    "title": "Veezha Veera (From \"OM Chapter 1: Udhiram  - The Blood Wood\") [Tamil]",
    "artist": "Sai Abhyankkar, Tippu & Arun Srinivasan",
    "saavnId": null
@@ -51,6 +46,16 @@
   {
    "title": "Antidote",
    "artist": "Karan Aujla",
+   "saavnId": null
+  },
+  {
+   "title": "Straight Up",
+   "artist": "Karan Aujla & MXRCI",
+   "saavnId": null
+  },
+  {
+   "title": "Gehra Hua",
+   "artist": "Shashwat Sachdev, Arijit Singh, Irshad Kamil & Armaan Khan",
    "saavnId": null
   },
   {
@@ -64,18 +69,8 @@
    "saavnId": null
   },
   {
-   "title": "Straight Up",
-   "artist": "Karan Aujla & MXRCI",
-   "saavnId": null
-  },
-  {
    "title": "FA FA FA (From \"O.M: Operation Mole\")",
    "artist": "Sai Abhyankkar & Thamizh Aadhavan",
-   "saavnId": null
-  },
-  {
-   "title": "LOA",
-   "artist": "Cheema Y & Gur Sidhu",
    "saavnId": null
   },
   {
@@ -84,8 +79,18 @@
    "saavnId": null
   },
   {
+   "title": "LOA",
+   "artist": "Cheema Y & Gur Sidhu",
+   "saavnId": null
+  },
+  {
    "title": "Pull Up",
    "artist": "Cheema Y & Gur Sidhu",
+   "saavnId": null
+  },
+  {
+   "title": "Aeroplane (From \"Think Indie\")",
+   "artist": "Paal Dabba",
    "saavnId": null
   },
   {
@@ -119,13 +124,8 @@
    "saavnId": null
   },
   {
-   "title": "Aeroplane (From \"Think Indie\")",
-   "artist": "Paal Dabba",
-   "saavnId": null
-  },
-  {
-   "title": "KALYANI (Remix)",
-   "artist": "ARJN, KDS, FIFTY4 & Shreya Ghoshal",
+   "title": "Malang (Title Track) [From \"Malang - Unleash the Madness\"]",
+   "artist": "Ved Sharma",
    "saavnId": null
   }
  ]
