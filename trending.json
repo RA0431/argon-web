@@ -1,31 +1,27 @@
 {
- "updated": "2026-12-13T02:45:10.891Z",
+ "updated": "2026-12-13T17:25:53.414Z",
  "region": "IN",
  "youtube": [],
  "apple": [
   {
    "title": "Ashke",
    "artist": "Karan Aujla & MXRCI",
-   "saavnId": "AhkSYQEF",
-   "saavnTitle": "Ashke"
+   "saavnId": null
   },
   {
    "title": "Luxury",
    "artist": "Cheema Y & Gur Sidhu",
-   "saavnId": "8v3hrNHV",
-   "saavnTitle": "Luxury"
+   "saavnId": null
   },
   {
    "title": "Brownie",
    "artist": "Cheema Y & Gur Sidhu",
-   "saavnId": "jE5oLvZK",
-   "saavnTitle": "Brownie"
+   "saavnId": null
   },
   {
    "title": "Straight Up",
    "artist": "Karan Aujla & MXRCI",
-   "saavnId": "VD-330VU",
-   "saavnTitle": "Straight Up"
+   "saavnId": null
   },
   {
    "title": "On Top",
@@ -33,22 +29,24 @@
    "saavnId": null
   },
   {
+   "title": "Louie V (feat. Gurlez Akhtar)",
+   "artist": "Cheema Y & Gur Sidhu",
+   "saavnId": null
+  },
+  {
    "title": "Dilruba Dilnasheen",
    "artist": "Rito Riba & Siddhant Kaushal",
-   "saavnId": "ISio-iOf",
-   "saavnTitle": "Dilruba Dilnasheen"
+   "saavnId": null
   },
   {
    "title": "Tu Mil Jaaye (From \"KING\")",
    "artist": "Sachin-Jigar, Arijit Singh, Ed Sheeran, Madhubanti Bagchi & Kumaar",
-   "saavnId": "QcfFd62t",
-   "saavnTitle": "Tu Mil Jaaye (From \"KING\")"
+   "saavnId": null
   },
   {
-   "title": "Louie V (feat. Gurlez Akhtar)",
-   "artist": "Cheema Y & Gur Sidhu",
-   "saavnId": "BGN9mEA7",
-   "saavnTitle": "Louie V"
+   "title": "Gehra Hua",
+   "artist": "Shashwat Sachdev, Arijit Singh, Irshad Kamil & Armaan Khan",
+   "saavnId": null
   },
   {
    "title": "Veezha Veera (From \"OM Chapter 1: Udhiram  - The Blood Wood\") [Tamil]",
@@ -56,28 +54,19 @@
    "saavnId": null
   },
   {
-   "title": "Gehra Hua",
-   "artist": "Shashwat Sachdev, Arijit Singh, Irshad Kamil & Armaan Khan",
-   "saavnId": "YiVML4Zo",
-   "saavnTitle": "Gehra Hua (From \"Dhurandhar\")"
+   "title": "Aeroplane (From \"Think Indie\")",
+   "artist": "Paal Dabba",
+   "saavnId": null
   },
   {
    "title": "Antidote",
    "artist": "Karan Aujla",
-   "saavnId": "OTmiAydz",
-   "saavnTitle": "ANTIDOTE"
-  },
-  {
-   "title": "Aeroplane (From \"Think Indie\")",
-   "artist": "Paal Dabba",
-   "saavnId": "h6u1E1_R",
-   "saavnTitle": "Aeroplane (From \"Think Indie\")"
+   "saavnId": null
   },
   {
    "title": "Baba Marley",
    "artist": "Cheema Y & Gur Sidhu",
-   "saavnId": "AUxSLcRs",
-   "saavnTitle": "Baba Marley"
+   "saavnId": null
   },
   {
    "title": "FA FA FA (From \"O.M: Operation Mole\")",
@@ -87,26 +76,27 @@
   {
    "title": "Radhimaa (feat. Sai Smriti) [From \"Think Indie\"]",
    "artist": "Sai Abhyankkar, Nargis Teji, Asma Teji & Vivek",
-   "saavnId": "P5pjB99X",
-   "saavnTitle": "Radhimaa (From \"Think Indie\")"
-  },
-  {
-   "title": "Arz Kiya Hai  Coke Studio Bharat",
-   "artist": "Anuv Jain",
-   "saavnId": "cli-P2pu",
-   "saavnTitle": "Arz Kiya Hai | Coke Studio Bharat"
+   "saavnId": null
   },
   {
    "title": "For A Reason",
    "artist": "Karan Aujla & Ikky",
-   "saavnId": "sN24LH3L",
-   "saavnTitle": "For A Reason"
+   "saavnId": null
   },
   {
-   "title": "Lover",
-   "artist": "Diljit Dosanjh",
-   "saavnId": "M7k5t7vw",
-   "saavnTitle": "Lover"
+   "title": "Arz Kiya Hai  Coke Studio Bharat",
+   "artist": "Anuv Jain",
+   "saavnId": null
+  },
+  {
+   "title": "One Name",
+   "artist": "Anirudh Ravichander & Super Subu",
+   "saavnId": null
+  },
+  {
+   "title": "Ghost",
+   "artist": "Cheema Y & Gur Sidhu",
+   "saavnId": null
   },
   {
    "title": "I Really Do...",
@@ -114,40 +104,29 @@
    "saavnId": null
   },
   {
-   "title": "One Name",
-   "artist": "Anirudh Ravichander & Super Subu",
-   "saavnId": "MR9vBb1t",
-   "saavnTitle": "One Name (From \"Jailer 2\")"
-  },
-  {
-   "title": "Ghost",
-   "artist": "Cheema Y & Gur Sidhu",
-   "saavnId": "fBlL7tzT",
-   "saavnTitle": "Ghost"
-  },
-  {
    "title": "Kya Baat Hai (feat. Pranjal Dahiya)",
    "artist": "Bintu Pabra & Manisha Sharma",
-   "saavnId": "c987Lh04",
-   "saavnTitle": "Kya Baat Hai"
+   "saavnId": null
   },
   {
-   "title": "Tum Se Tum Tak",
-   "artist": "Niyam",
-   "saavnId": "-8mqQDh5",
-   "saavnTitle": "Tum Se Tum Tak"
-  },
-  {
-   "title": "Low Fade",
-   "artist": "Karan Aujla & MXRCI",
-   "saavnId": "P-3rf5qD",
-   "saavnTitle": "Low Fade"
+   "title": "Tainu Khabar Nahi",
+   "artist": "Sachin-Jigar, Arijit Singh & Amitabh Bhattacharya",
+   "saavnId": null
   },
   {
    "title": "G-Star",
    "artist": "Cheema Y & Gur Sidhu",
-   "saavnId": "uj4HhKx9",
-   "saavnTitle": "G-Star"
+   "saavnId": null
+  },
+  {
+   "title": "Jaiye Sajana",
+   "artist": "Shashwat Sachdev, Jasmine Sandlas & Satinder Sartaaj",
+   "saavnId": null
+  },
+  {
+   "title": "Low Fade",
+   "artist": "Karan Aujla & MXRCI",
+   "saavnId": null
   }
  ]
 }
