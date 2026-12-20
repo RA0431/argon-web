@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T19:14:47.767Z",
+ "updated": "2026-12-20T23:23:03.955Z",
  "region": "IN",
  "youtube": [],
  "apple": [
@@ -45,16 +45,16 @@
    "saavnTitle": "ANTIDOTE"
   },
   {
-   "title": "Brownie",
-   "artist": "Cheema Y & Gur Sidhu",
-   "saavnId": "jE5oLvZK",
-   "saavnTitle": "Brownie"
-  },
-  {
    "title": "Aeroplane (From \"Think Indie\")",
    "artist": "Paal Dabba",
    "saavnId": "h6u1E1_R",
    "saavnTitle": "Aeroplane (From \"Think Indie\")"
+  },
+  {
+   "title": "Brownie",
+   "artist": "Cheema Y & Gur Sidhu",
+   "saavnId": "jE5oLvZK",
+   "saavnTitle": "Brownie"
   },
   {
    "title": "Veezha Veera (From \"OM Chapter 1: Udhiram  - The Blood Wood\") [Tamil]",
@@ -93,16 +93,16 @@
    "saavnTitle": "FA FA FA (From \"O.M: Operation Mole\")"
   },
   {
-   "title": "Baba Marley",
-   "artist": "Cheema Y & Gur Sidhu",
-   "saavnId": "AUxSLcRs",
-   "saavnTitle": "Baba Marley"
-  },
-  {
    "title": "Arz Kiya Hai  Coke Studio Bharat",
    "artist": "Anuv Jain",
    "saavnId": "cli-P2pu",
    "saavnTitle": "Arz Kiya Hai | Coke Studio Bharat"
+  },
+  {
+   "title": "Baba Marley",
+   "artist": "Cheema Y & Gur Sidhu",
+   "saavnId": "AUxSLcRs",
+   "saavnTitle": "Baba Marley"
   },
   {
    "title": "Kya Baat Hai (feat. Pranjal Dahiya)",
@@ -135,22 +135,22 @@
    "saavnTitle": "One Name (From \"Jailer 2\")"
   },
   {
-   "title": "Winning Speech",
-   "artist": "Karan Aujla & MXRCI",
-   "saavnId": "DF6eazs2",
-   "saavnTitle": "Winning Speech"
+   "title": "Lover",
+   "artist": "Diljit Dosanjh",
+   "saavnId": "M7k5t7vw",
+   "saavnTitle": "Lover"
   },
   {
    "title": "Tainu Khabar Nahi",
    "artist": "Sachin-Jigar, Arijit Singh & Amitabh Bhattacharya",
-   "saavnId": "PNnkHo8P",
+   "saavnId": "dpPkaWEY",
    "saavnTitle": "Tainu Khabar Nahi"
   },
   {
-   "title": "Jaiye Sajana",
-   "artist": "Shashwat Sachdev, Jasmine Sandlas & Satinder Sartaaj",
-   "saavnId": "wgBpyZTR",
-   "saavnTitle": "Jaiye Sajana (From \"Dhurandhar The Revenge\")"
+   "title": "Winning Speech",
+   "artist": "Karan Aujla & MXRCI",
+   "saavnId": "DF6eazs2",
+   "saavnTitle": "Winning Speech"
   }
  ]
 }
