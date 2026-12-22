@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T03:50:28.501Z",
+ "updated": "2026-12-22T11:22:11.069Z",
  "region": "IN",
  "youtube": [],
  "apple": [
@@ -22,27 +22,21 @@
    "saavnTitle": "Luxury"
   },
   {
-   "title": "On Top",
-   "artist": "Karan Aujla",
-   "saavnId": null
-  },
-  {
    "title": "Tu Mil Jaaye (From \"KING\")",
    "artist": "Sachin-Jigar, Arijit Singh, Ed Sheeran, Madhubanti Bagchi & Kumaar",
    "saavnId": "QcfFd62t",
    "saavnTitle": "Tu Mil Jaaye (From \"KING\")"
   },
   {
+   "title": "On Top",
+   "artist": "Karan Aujla",
+   "saavnId": null
+  },
+  {
    "title": "Gehra Hua",
    "artist": "Shashwat Sachdev, Arijit Singh, Irshad Kamil & Armaan Khan",
    "saavnId": "YiVML4Zo",
    "saavnTitle": "Gehra Hua (From \"Dhurandhar\")"
-  },
-  {
-   "title": "Antidote",
-   "artist": "Karan Aujla",
-   "saavnId": "OTmiAydz",
-   "saavnTitle": "ANTIDOTE"
   },
   {
    "title": "Aeroplane (From \"Think Indie\")",
@@ -57,6 +51,18 @@
    "saavnTitle": "Veezha Veera (From \"O.M: Operation Mole\")"
   },
   {
+   "title": "Antidote",
+   "artist": "Karan Aujla",
+   "saavnId": "OTmiAydz",
+   "saavnTitle": "ANTIDOTE"
+  },
+  {
+   "title": "Shree Hanuman Chalisa",
+   "artist": "Hariharan",
+   "saavnId": "7CwLvXc6",
+   "saavnTitle": "Shree Hanuman Chalisa"
+  },
+  {
    "title": "Brownie",
    "artist": "Cheema Y & Gur Sidhu",
    "saavnId": "jE5oLvZK",
@@ -67,18 +73,6 @@
    "artist": "Rito Riba & Siddhant Kaushal",
    "saavnId": "ISio-iOf",
    "saavnTitle": "Dilruba Dilnasheen"
-  },
-  {
-   "title": "Louie V (feat. Gurlez Akhtar)",
-   "artist": "Cheema Y & Gur Sidhu",
-   "saavnId": "BGN9mEA7",
-   "saavnTitle": "Louie V"
-  },
-  {
-   "title": "For A Reason",
-   "artist": "Karan Aujla & Ikky",
-   "saavnId": "vLSaC03b",
-   "saavnTitle": "For A Reason"
   },
   {
    "title": "FA FA FA (From \"O.M: Operation Mole\")",
@@ -99,10 +93,16 @@
    "saavnTitle": "Tum Se Tum Tak"
   },
   {
-   "title": "Kya Baat Hai (feat. Pranjal Dahiya)",
-   "artist": "Bintu Pabra & Manisha Sharma",
-   "saavnId": "c987Lh04",
-   "saavnTitle": "Kya Baat Hai"
+   "title": "Louie V (feat. Gurlez Akhtar)",
+   "artist": "Cheema Y & Gur Sidhu",
+   "saavnId": "BGN9mEA7",
+   "saavnTitle": "Louie V"
+  },
+  {
+   "title": "For A Reason",
+   "artist": "Karan Aujla & Ikky",
+   "saavnId": "vLSaC03b",
+   "saavnTitle": "For A Reason"
   },
   {
    "title": "Arz Kiya Hai  Coke Studio Bharat",
@@ -111,10 +111,16 @@
    "saavnTitle": "Arz Kiya Hai | Coke Studio Bharat"
   },
   {
-   "title": "Lover",
-   "artist": "Diljit Dosanjh",
-   "saavnId": "M7k5t7vw",
-   "saavnTitle": "Lover"
+   "title": "One Name",
+   "artist": "Anirudh Ravichander & Super Subu",
+   "saavnId": "MR9vBb1t",
+   "saavnTitle": "One Name (From \"Jailer 2\")"
+  },
+  {
+   "title": "Kya Baat Hai (feat. Pranjal Dahiya)",
+   "artist": "Bintu Pabra & Manisha Sharma",
+   "saavnId": "c987Lh04",
+   "saavnTitle": "Kya Baat Hai"
   },
   {
    "title": "Baba Marley",
@@ -135,22 +141,16 @@
    "saavnTitle": "Softly"
   },
   {
-   "title": "One Name",
-   "artist": "Anirudh Ravichander & Super Subu",
-   "saavnId": "MR9vBb1t",
-   "saavnTitle": "One Name (From \"Jailer 2\")"
-  },
-  {
    "title": "Winning Speech",
    "artist": "Karan Aujla & MXRCI",
    "saavnId": "DF6eazs2",
    "saavnTitle": "Winning Speech"
   },
   {
-   "title": "Low Fade",
-   "artist": "Karan Aujla & MXRCI",
-   "saavnId": "P-3rf5qD",
-   "saavnTitle": "Low Fade"
+   "title": "Tainu Khabar Nahi",
+   "artist": "Sachin-Jigar, Arijit Singh & Amitabh Bhattacharya",
+   "saavnId": "RmdjIjCm",
+   "saavnTitle": "Tainu Khabar Nahi"
   }
  ]
 }
