@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T19:10:31.949Z",
+ "updated": "2026-12-23T00:22:03.703Z",
  "region": "IN",
  "youtube": [],
  "apple": [
@@ -10,16 +10,16 @@
    "saavnTitle": "Ashke"
   },
   {
-   "title": "Luxury",
-   "artist": "Cheema Y & Gur Sidhu",
-   "saavnId": "8v3hrNHV",
-   "saavnTitle": "Luxury"
-  },
-  {
    "title": "Straight Up",
    "artist": "Karan Aujla & MXRCI",
    "saavnId": "VD-330VU",
    "saavnTitle": "Straight Up"
+  },
+  {
+   "title": "Luxury",
+   "artist": "Cheema Y & Gur Sidhu",
+   "saavnId": "8v3hrNHV",
+   "saavnTitle": "Luxury"
   },
   {
    "title": "On Top",
@@ -81,16 +81,10 @@
    "saavnTitle": "FA FA FA (From \"O.M: Operation Mole\")"
   },
   {
-   "title": "Shree Hanuman Chalisa",
-   "artist": "Hariharan",
-   "saavnId": "7CwLvXc6",
-   "saavnTitle": "Shree Hanuman Chalisa"
-  },
-  {
-   "title": "Radhimaa (feat. Sai Smriti) [From \"Think Indie\"]",
-   "artist": "Sai Abhyankkar, Nargis Teji, Asma Teji & Vivek",
-   "saavnId": "P5pjB99X",
-   "saavnTitle": "Radhimaa (From \"Think Indie\")"
+   "title": "For A Reason",
+   "artist": "Karan Aujla & Ikky",
+   "saavnId": "vLSaC03b",
+   "saavnTitle": "For A Reason"
   },
   {
    "title": "Tum Se Tum Tak",
@@ -99,22 +93,16 @@
    "saavnTitle": "Tum Se Tum Tak"
   },
   {
-   "title": "For A Reason",
-   "artist": "Karan Aujla & Ikky",
-   "saavnId": "vLSaC03b",
-   "saavnTitle": "For A Reason"
+   "title": "Radhimaa (feat. Sai Smriti) [From \"Think Indie\"]",
+   "artist": "Sai Abhyankkar, Nargis Teji, Asma Teji & Vivek",
+   "saavnId": "P5pjB99X",
+   "saavnTitle": "Radhimaa (From \"Think Indie\")"
   },
   {
    "title": "Kya Baat Hai (feat. Pranjal Dahiya)",
    "artist": "Bintu Pabra & Manisha Sharma",
    "saavnId": "c987Lh04",
    "saavnTitle": "Kya Baat Hai"
-  },
-  {
-   "title": "Baba Marley",
-   "artist": "Cheema Y & Gur Sidhu",
-   "saavnId": "AUxSLcRs",
-   "saavnTitle": "Baba Marley"
   },
   {
    "title": "Arz Kiya Hai  Coke Studio Bharat",
@@ -129,16 +117,28 @@
    "saavnTitle": "I Really Do..."
   },
   {
-   "title": "Softly",
-   "artist": "Karan Aujla & Ikky",
-   "saavnId": "znMxlCcL",
-   "saavnTitle": "Softly"
+   "title": "Baba Marley",
+   "artist": "Cheema Y & Gur Sidhu",
+   "saavnId": "AUxSLcRs",
+   "saavnTitle": "Baba Marley"
   },
   {
    "title": "One Name",
    "artist": "Anirudh Ravichander & Super Subu",
    "saavnId": "MR9vBb1t",
    "saavnTitle": "One Name (From \"Jailer 2\")"
+  },
+  {
+   "title": "Softly",
+   "artist": "Karan Aujla & Ikky",
+   "saavnId": "znMxlCcL",
+   "saavnTitle": "Softly"
+  },
+  {
+   "title": "Shree Hanuman Chalisa",
+   "artist": "Hariharan",
+   "saavnId": "7CwLvXc6",
+   "saavnTitle": "Shree Hanuman Chalisa"
   },
   {
    "title": "Winning Speech",
