@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T21:56:45.083Z",
+ "updated": "2026-12-25T02:25:31.157Z",
  "region": "IN",
  "youtube": [],
  "apple": [
@@ -81,16 +81,16 @@
    "saavnTitle": "Dilruba Dilnasheen"
   },
   {
-   "title": "For A Reason",
-   "artist": "Karan Aujla & Ikky",
-   "saavnId": "vLSaC03b",
-   "saavnTitle": "For A Reason"
-  },
-  {
    "title": "Tum Se Tum Tak",
    "artist": "Niyam",
    "saavnId": "8tbgtHVB",
    "saavnTitle": "Tum Se Tum Tak"
+  },
+  {
+   "title": "For A Reason",
+   "artist": "Karan Aujla & Ikky",
+   "saavnId": "vLSaC03b",
+   "saavnTitle": "For A Reason"
   },
   {
    "title": "Louie V (feat. Gurlez Akhtar)",
@@ -99,16 +99,16 @@
    "saavnTitle": "Louie V"
   },
   {
-   "title": "I Really Do...",
-   "artist": "Karan Aujla & Ikky",
-   "saavnId": "1vja2Ptl",
-   "saavnTitle": "I Really Do..."
-  },
-  {
    "title": "Arz Kiya Hai  Coke Studio Bharat",
    "artist": "Anuv Jain",
    "saavnId": "cli-P2pu",
    "saavnTitle": "Arz Kiya Hai | Coke Studio Bharat"
+  },
+  {
+   "title": "I Really Do...",
+   "artist": "Karan Aujla & Ikky",
+   "saavnId": "1vja2Ptl",
+   "saavnTitle": "I Really Do..."
   },
   {
    "title": "One Name",
@@ -117,16 +117,16 @@
    "saavnTitle": "One Name (From \"Jailer 2\")"
   },
   {
-   "title": "Kya Baat Hai (feat. Pranjal Dahiya)",
-   "artist": "Bintu Pabra & Manisha Sharma",
-   "saavnId": "c987Lh04",
-   "saavnTitle": "Kya Baat Hai"
-  },
-  {
    "title": "Softly",
    "artist": "Karan Aujla & Ikky",
    "saavnId": "znMxlCcL",
    "saavnTitle": "Softly"
+  },
+  {
+   "title": "Kya Baat Hai (feat. Pranjal Dahiya)",
+   "artist": "Bintu Pabra & Manisha Sharma",
+   "saavnId": "c987Lh04",
+   "saavnTitle": "Kya Baat Hai"
   },
   {
    "title": "Baba Marley",
@@ -147,10 +147,10 @@
    "saavnTitle": "Low Fade"
   },
   {
-   "title": "At Peace",
-   "artist": "Karan Aujla & Ikky",
-   "saavnId": "dpbO4QWZ",
-   "saavnTitle": "At Peace"
+   "title": "Lover",
+   "artist": "Diljit Dosanjh",
+   "saavnId": "M7k5t7vw",
+   "saavnTitle": "Lover"
   }
  ]
 }
