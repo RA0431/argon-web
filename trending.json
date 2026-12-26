@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T16:14:57.745Z",
+ "updated": "2026-12-26T20:46:34.346Z",
  "region": "IN",
  "youtube": [],
  "apple": [
@@ -28,15 +28,15 @@
    "saavnTitle": "Tu Mil Jaaye (From \"KING\")"
   },
   {
+   "title": "On Top",
+   "artist": "Karan Aujla",
+   "saavnId": null
+  },
+  {
    "title": "Gehra Hua",
    "artist": "Shashwat Sachdev, Arijit Singh, Irshad Kamil & Armaan Khan",
    "saavnId": "YiVML4Zo",
    "saavnTitle": "Gehra Hua (From \"Dhurandhar\")"
-  },
-  {
-   "title": "On Top",
-   "artist": "Karan Aujla",
-   "saavnId": null
   },
   {
    "title": "Aeroplane (From \"Think Indie\")",
@@ -57,28 +57,28 @@
    "saavnTitle": "Veezha Veera (From \"O.M: Operation Mole\")"
   },
   {
-   "title": "Radhimaa (feat. Sai Smriti) [From \"Think Indie\"]",
-   "artist": "Sai Abhyankkar, Nargis Teji, Asma Teji & Vivek",
-   "saavnId": "P5pjB99X",
-   "saavnTitle": "Radhimaa (From \"Think Indie\")"
-  },
-  {
    "title": "Brownie",
    "artist": "Cheema Y & Gur Sidhu",
    "saavnId": "jE5oLvZK",
    "saavnTitle": "Brownie"
   },
   {
-   "title": "FA FA FA (From \"O.M: Operation Mole\")",
-   "artist": "Sai Abhyankkar & Thamizh Aadhavan",
-   "saavnId": "3xoxFPY_",
-   "saavnTitle": "FA FA FA (From \"O.M: Operation Mole\")"
+   "title": "Radhimaa (feat. Sai Smriti) [From \"Think Indie\"]",
+   "artist": "Sai Abhyankkar, Nargis Teji, Asma Teji & Vivek",
+   "saavnId": "P5pjB99X",
+   "saavnTitle": "Radhimaa (From \"Think Indie\")"
   },
   {
    "title": "Dilruba Dilnasheen",
    "artist": "Rito Riba & Siddhant Kaushal",
    "saavnId": "ISio-iOf",
    "saavnTitle": "Dilruba Dilnasheen"
+  },
+  {
+   "title": "FA FA FA (From \"O.M: Operation Mole\")",
+   "artist": "Sai Abhyankkar & Thamizh Aadhavan",
+   "saavnId": "3xoxFPY_",
+   "saavnTitle": "FA FA FA (From \"O.M: Operation Mole\")"
   },
   {
    "title": "For A Reason",
@@ -93,28 +93,22 @@
    "saavnTitle": "Tum Se Tum Tak"
   },
   {
-   "title": "Arz Kiya Hai  Coke Studio Bharat",
-   "artist": "Anuv Jain",
-   "saavnId": "cli-P2pu",
-   "saavnTitle": "Arz Kiya Hai | Coke Studio Bharat"
-  },
-  {
    "title": "Softly",
    "artist": "Karan Aujla & Ikky",
    "saavnId": "znMxlCcL",
    "saavnTitle": "Softly"
   },
   {
+   "title": "Arz Kiya Hai  Coke Studio Bharat",
+   "artist": "Anuv Jain",
+   "saavnId": "cli-P2pu",
+   "saavnTitle": "Arz Kiya Hai | Coke Studio Bharat"
+  },
+  {
    "title": "Louie V (feat. Gurlez Akhtar)",
    "artist": "Cheema Y & Gur Sidhu",
    "saavnId": "BGN9mEA7",
    "saavnTitle": "Louie V"
-  },
-  {
-   "title": "One Name",
-   "artist": "Anirudh Ravichander & Super Subu",
-   "saavnId": "MR9vBb1t",
-   "saavnTitle": "One Name (From \"Jailer 2\")"
   },
   {
    "title": "I Really Do...",
@@ -129,9 +123,15 @@
    "saavnTitle": "Kya Baat Hai"
   },
   {
+   "title": "One Name",
+   "artist": "Anirudh Ravichander & Super Subu",
+   "saavnId": "MR9vBb1t",
+   "saavnTitle": "One Name (From \"Jailer 2\")"
+  },
+  {
    "title": "Tainu Khabar Nahi",
    "artist": "Sachin-Jigar, Arijit Singh & Amitabh Bhattacharya",
-   "saavnId": "RmdjIjCm",
+   "saavnId": "hX00mPG9",
    "saavnTitle": "Tainu Khabar Nahi"
   },
   {
@@ -141,16 +141,16 @@
    "saavnTitle": "Winning Speech"
   },
   {
-   "title": "Shree Hanuman Chalisa",
-   "artist": "Hariharan",
-   "saavnId": "7CwLvXc6",
-   "saavnTitle": "Shree Hanuman Chalisa"
+   "title": "Low Fade",
+   "artist": "Karan Aujla & MXRCI",
+   "saavnId": "P-3rf5qD",
+   "saavnTitle": "Low Fade"
   },
   {
-   "title": "Jaiye Sajana",
-   "artist": "Shashwat Sachdev, Jasmine Sandlas & Satinder Sartaaj",
-   "saavnId": "wgBpyZTR",
-   "saavnTitle": "Jaiye Sajana (From \"Dhurandhar The Revenge\")"
+   "title": "Baba Marley",
+   "artist": "Cheema Y & Gur Sidhu",
+   "saavnId": "AUxSLcRs",
+   "saavnTitle": "Baba Marley"
   }
  ]
 }
