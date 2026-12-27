@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T20:46:34.346Z",
+ "updated": "2026-12-27T00:35:17.734Z",
  "region": "IN",
  "youtube": [],
  "apple": [
@@ -28,15 +28,15 @@
    "saavnTitle": "Tu Mil Jaaye (From \"KING\")"
   },
   {
-   "title": "On Top",
-   "artist": "Karan Aujla",
-   "saavnId": null
-  },
-  {
    "title": "Gehra Hua",
    "artist": "Shashwat Sachdev, Arijit Singh, Irshad Kamil & Armaan Khan",
    "saavnId": "YiVML4Zo",
    "saavnTitle": "Gehra Hua (From \"Dhurandhar\")"
+  },
+  {
+   "title": "On Top",
+   "artist": "Karan Aujla",
+   "saavnId": null
   },
   {
    "title": "Aeroplane (From \"Think Indie\")",
@@ -57,16 +57,16 @@
    "saavnTitle": "Veezha Veera (From \"O.M: Operation Mole\")"
   },
   {
-   "title": "Brownie",
-   "artist": "Cheema Y & Gur Sidhu",
-   "saavnId": "jE5oLvZK",
-   "saavnTitle": "Brownie"
-  },
-  {
    "title": "Radhimaa (feat. Sai Smriti) [From \"Think Indie\"]",
    "artist": "Sai Abhyankkar, Nargis Teji, Asma Teji & Vivek",
    "saavnId": "P5pjB99X",
    "saavnTitle": "Radhimaa (From \"Think Indie\")"
+  },
+  {
+   "title": "Brownie",
+   "artist": "Cheema Y & Gur Sidhu",
+   "saavnId": "jE5oLvZK",
+   "saavnTitle": "Brownie"
   },
   {
    "title": "Dilruba Dilnasheen",
@@ -93,16 +93,16 @@
    "saavnTitle": "Tum Se Tum Tak"
   },
   {
-   "title": "Softly",
-   "artist": "Karan Aujla & Ikky",
-   "saavnId": "znMxlCcL",
-   "saavnTitle": "Softly"
-  },
-  {
    "title": "Arz Kiya Hai  Coke Studio Bharat",
    "artist": "Anuv Jain",
    "saavnId": "cli-P2pu",
    "saavnTitle": "Arz Kiya Hai | Coke Studio Bharat"
+  },
+  {
+   "title": "Softly",
+   "artist": "Karan Aujla & Ikky",
+   "saavnId": "znMxlCcL",
+   "saavnTitle": "Softly"
   },
   {
    "title": "Louie V (feat. Gurlez Akhtar)",
@@ -131,7 +131,7 @@
   {
    "title": "Tainu Khabar Nahi",
    "artist": "Sachin-Jigar, Arijit Singh & Amitabh Bhattacharya",
-   "saavnId": "hX00mPG9",
+   "saavnId": "PNnkHo8P",
    "saavnTitle": "Tainu Khabar Nahi"
   },
   {
@@ -141,16 +141,16 @@
    "saavnTitle": "Winning Speech"
   },
   {
+   "title": "Lover",
+   "artist": "Diljit Dosanjh",
+   "saavnId": "M7k5t7vw",
+   "saavnTitle": "Lover"
+  },
+  {
    "title": "Low Fade",
    "artist": "Karan Aujla & MXRCI",
    "saavnId": "P-3rf5qD",
    "saavnTitle": "Low Fade"
-  },
-  {
-   "title": "Baba Marley",
-   "artist": "Cheema Y & Gur Sidhu",
-   "saavnId": "AUxSLcRs",
-   "saavnTitle": "Baba Marley"
   }
  ]
 }
