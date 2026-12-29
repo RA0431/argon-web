@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T00:58:49.121Z",
+ "updated": "2026-12-29T08:08:50.067Z",
  "region": "IN",
  "youtube": [],
  "apple": [
@@ -28,15 +28,15 @@
    "saavnTitle": "Aeroplane (From \"Think Indie\")"
   },
   {
+   "title": "On Top",
+   "artist": "Karan Aujla",
+   "saavnId": null
+  },
+  {
    "title": "Tu Mil Jaaye (From \"KING\")",
    "artist": "Sachin-Jigar, Arijit Singh, Ed Sheeran, Madhubanti Bagchi & Kumaar",
    "saavnId": "QcfFd62t",
    "saavnTitle": "Tu Mil Jaaye (From \"KING\")"
-  },
-  {
-   "title": "On Top",
-   "artist": "Karan Aujla",
-   "saavnId": null
   },
   {
    "title": "Gehra Hua",
@@ -81,6 +81,12 @@
    "saavnTitle": "Dilruba Dilnasheen"
   },
   {
+   "title": "Arz Kiya Hai  Coke Studio Bharat",
+   "artist": "Anuv Jain",
+   "saavnId": "cli-P2pu",
+   "saavnTitle": "Arz Kiya Hai | Coke Studio Bharat"
+  },
+  {
    "title": "Brownie",
    "artist": "Cheema Y & Gur Sidhu",
    "saavnId": "jE5oLvZK",
@@ -91,12 +97,6 @@
    "artist": "Karan Aujla & Ikky",
    "saavnId": "vLSaC03b",
    "saavnTitle": "For A Reason"
-  },
-  {
-   "title": "Arz Kiya Hai  Coke Studio Bharat",
-   "artist": "Anuv Jain",
-   "saavnId": "cli-P2pu",
-   "saavnTitle": "Arz Kiya Hai | Coke Studio Bharat"
   },
   {
    "title": "Softly",
@@ -111,21 +111,9 @@
    "saavnTitle": "I Really Do..."
   },
   {
-   "title": "Kya Baat Hai (feat. Pranjal Dahiya)",
-   "artist": "Bintu Pabra & Manisha Sharma",
-   "saavnId": "c987Lh04",
-   "saavnTitle": "Kya Baat Hai"
-  },
-  {
-   "title": "Louie V (feat. Gurlez Akhtar)",
-   "artist": "Cheema Y & Gur Sidhu",
-   "saavnId": "BGN9mEA7",
-   "saavnTitle": "Louie V"
-  },
-  {
    "title": "Tainu Khabar Nahi",
    "artist": "Sachin-Jigar, Arijit Singh & Amitabh Bhattacharya",
-   "saavnId": "RmdjIjCm",
+   "saavnId": "PNnkHo8P",
    "saavnTitle": "Tainu Khabar Nahi"
   },
   {
@@ -135,10 +123,10 @@
    "saavnTitle": "Khat"
   },
   {
-   "title": "Winning Speech",
-   "artist": "Karan Aujla & MXRCI",
-   "saavnId": "DF6eazs2",
-   "saavnTitle": "Winning Speech"
+   "title": "Kya Baat Hai (feat. Pranjal Dahiya)",
+   "artist": "Bintu Pabra & Manisha Sharma",
+   "saavnId": "c987Lh04",
+   "saavnTitle": "Kya Baat Hai"
   },
   {
    "title": "Khuda Jaane",
@@ -147,10 +135,22 @@
    "saavnTitle": "Khuda Jaane (From \"Bachna Ae Haseeno\")"
   },
   {
-   "title": "Low Fade",
-   "artist": "Karan Aujla & MXRCI",
-   "saavnId": "P-3rf5qD",
-   "saavnTitle": "Low Fade"
+   "title": "Louie V (feat. Gurlez Akhtar)",
+   "artist": "Cheema Y & Gur Sidhu",
+   "saavnId": "BGN9mEA7",
+   "saavnTitle": "Louie V"
+  },
+  {
+   "title": "Lover",
+   "artist": "Diljit Dosanjh",
+   "saavnId": "M7k5t7vw",
+   "saavnTitle": "Lover"
+  },
+  {
+   "title": "Tujhe Kitna Chahne Lage",
+   "artist": "Arijit Singh",
+   "saavnId": "3NsydDin",
+   "saavnTitle": "Tujhe Kitna Chahne Lage (From \"Kabir Singh\")"
   }
  ]
 }
