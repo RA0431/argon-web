@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T17:07:25.442Z",
+ "updated": "2026-12-29T23:26:20.669Z",
  "region": "IN",
  "youtube": [],
  "apple": [
@@ -75,28 +75,22 @@
    "saavnTitle": "Dilruba Dilnasheen"
   },
   {
-   "title": "Brownie",
-   "artist": "Cheema Y & Gur Sidhu",
-   "saavnId": "jE5oLvZK",
-   "saavnTitle": "Brownie"
-  },
-  {
    "title": "FA FA FA (From \"O.M: Operation Mole\")",
    "artist": "Sai Abhyankkar & Thamizh Aadhavan",
    "saavnId": "3xoxFPY_",
    "saavnTitle": "FA FA FA (From \"O.M: Operation Mole\")"
   },
   {
+   "title": "Brownie",
+   "artist": "Cheema Y & Gur Sidhu",
+   "saavnId": "jE5oLvZK",
+   "saavnTitle": "Brownie"
+  },
+  {
    "title": "For A Reason",
    "artist": "Karan Aujla & Ikky",
    "saavnId": "vLSaC03b",
    "saavnTitle": "For A Reason"
-  },
-  {
-   "title": "Shree Hanuman Chalisa",
-   "artist": "Hariharan",
-   "saavnId": "7CwLvXc6",
-   "saavnTitle": "Shree Hanuman Chalisa"
   },
   {
    "title": "Arz Kiya Hai  Coke Studio Bharat",
@@ -111,22 +105,16 @@
    "saavnTitle": "Softly"
   },
   {
-   "title": "I Really Do...",
-   "artist": "Karan Aujla & Ikky",
-   "saavnId": "1vja2Ptl",
-   "saavnTitle": "I Really Do..."
-  },
-  {
    "title": "Lover",
    "artist": "Diljit Dosanjh",
    "saavnId": "M7k5t7vw",
    "saavnTitle": "Lover"
   },
   {
-   "title": "Louie V (feat. Gurlez Akhtar)",
-   "artist": "Cheema Y & Gur Sidhu",
-   "saavnId": "BGN9mEA7",
-   "saavnTitle": "Louie V"
+   "title": "I Really Do...",
+   "artist": "Karan Aujla & Ikky",
+   "saavnId": "1vja2Ptl",
+   "saavnTitle": "I Really Do..."
   },
   {
    "title": "Kya Baat Hai (feat. Pranjal Dahiya)",
@@ -135,9 +123,15 @@
    "saavnTitle": "Kya Baat Hai"
   },
   {
+   "title": "Louie V (feat. Gurlez Akhtar)",
+   "artist": "Cheema Y & Gur Sidhu",
+   "saavnId": "BGN9mEA7",
+   "saavnTitle": "Louie V"
+  },
+  {
    "title": "Tainu Khabar Nahi",
    "artist": "Sachin-Jigar, Arijit Singh & Amitabh Bhattacharya",
-   "saavnId": "PNnkHo8P",
+   "saavnId": "VGRczHAs",
    "saavnTitle": "Tainu Khabar Nahi"
   },
   {
@@ -151,6 +145,12 @@
    "artist": "Navjot Ahuja",
    "saavnId": "IKc2REl8",
    "saavnTitle": "Khat"
+  },
+  {
+   "title": "Low Fade",
+   "artist": "Karan Aujla & MXRCI",
+   "saavnId": "P-3rf5qD",
+   "saavnTitle": "Low Fade"
   }
  ]
 }
